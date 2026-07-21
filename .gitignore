@@ -1,0 +1,20 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Object files and binaries
+*.o
+*.obj
+dpi_engine
+dpi_simple
+packet_analyzer
+packet_analyzer.exe
+
+# Generated output
+output.pcap
+
+# IDE and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
